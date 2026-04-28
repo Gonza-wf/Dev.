@@ -1,0 +1,40 @@
+.marqueeContainer {
+  width: 100%;
+  overflow: hidden;
+  background: var(--accent-primary);
+  padding: 1rem 0;
+  display: flex;
+  align-items: center;
+  position: relative;
+  transform: rotate(-2deg) scale(1.05); /* Slight diagonal effect */
+  z-index: 10;
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);
+}
+
+.marqueeContent {
+  display: flex;
+  white-space: nowrap;
+  animation: scroll 20s linear infinite;
+}
+
+.marqueeItem {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #fff;
+  text-transform: uppercase;
+  margin: 0 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.star {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.5);
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
